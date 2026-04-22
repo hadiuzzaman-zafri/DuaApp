@@ -1,13 +1,9 @@
+import HadithCard from "./components/HadithCard";
+
 function App() {
   return (
-
-    <div> 
-    <h1>Hello Zafri</h1>
-    <p>Welcome to React</p>
-    <p>Always Say Alhamdulillah</p>
-    </div>
-    
-  )
+    <HadithCard />
+  );
 }
 
 export default App;
